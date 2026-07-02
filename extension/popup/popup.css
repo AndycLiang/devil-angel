@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+body { width: 360px; margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #140b12; color: #f4eef2; font-size: 13px; }
+header { padding: 12px 14px 6px; background: linear-gradient(90deg,#2a1030,#4a1430); }
+.brand { font-weight: 700; font-size: 15px; }
+.brand span { letter-spacing: .3px; }
+.tabs { display: flex; gap: 6px; margin-top: 10px; }
+.tab { flex: 1; background: rgba(255,255,255,.08); color: #f4eef2; border: 0; padding: 6px; border-radius: 8px 8px 0 0; cursor: pointer; }
+.tab.active { background: #140b12; font-weight: 600; }
+
+.soul { padding: 12px 14px; }
+.meter { display: flex; align-items: center; gap: 8px; }
+.cap { font-size: 10px; width: 44px; text-align: center; opacity: .85; }
+.cap.heaven { color: #ffe9a8; }
+.cap.hell { color: #ff9db0; }
+.bar { position: relative; flex: 1; height: 14px; border-radius: 8px;
+  background: linear-gradient(90deg,#c81f3c,#ff9d54 35%,#cbb8cf 50%,#8fd3ff 65%,#d9f0ff); }
+.needle { position: absolute; top: -3px; width: 6px; height: 20px; background: #fff; border-radius: 3px;
+  box-shadow: 0 0 6px #fff, 0 0 2px #000; left: 50%; transform: translateX(-50%); transition: left .5s cubic-bezier(.4,1.3,.5,1); }
+.stats { display: flex; gap: 8px; margin-top: 12px; }
+.stat { flex: 1; background: rgba(255,255,255,.06); border-radius: 8px; padding: 8px; text-align: center; font-size: 11px; }
+.stat b { display: block; font-size: 17px; margin-top: 2px; }
+.stat.halo b { color: #ffe9a8; }
+.stat.sin b { color: #ff9db0; }
+.verdict { margin-top: 10px; font-size: 12px; line-height: 1.35; opacity: .95; text-align: center; }
+
+.add { padding: 10px 14px; border-top: 1px solid rgba(255,255,255,.08); }
+.add input#title { width: 100%; padding: 9px 10px; border-radius: 8px; border: 1px solid rgba(255,255,255,.14);
+  background: #1e1019; color: #fff; }
+.add .row { display: flex; gap: 6px; margin-top: 8px; align-items: center; }
+.sizes { display: flex; gap: 4px; }
+.sizes button { background: #24141f; color: #fff; border: 1px solid rgba(255,255,255,.14); border-radius: 8px;
+  padding: 6px 8px; cursor: pointer; font-size: 12px; }
+.sizes button small { opacity: .6; }
+.sizes button.active { background: #5a1330; border-color: #ff9db0; }
+#due { flex: 1; min-width: 0; background: #1e1019; color: #fff; border: 1px solid rgba(255,255,255,.14);
+  border-radius: 8px; padding: 6px; font-size: 11px; }
+.primary { background: #6a1636; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; cursor: pointer; font-weight: 600; }
+.primary:hover { background: #85204a; }
+
+.tasks { padding: 8px 14px 12px; border-top: 1px solid rgba(255,255,255,.08); }
+.tasks h3 { font-size: 12px; margin: 6px 0; display: flex; align-items: center; gap: 6px; }
+.pill { background: #5a1330; border-radius: 10px; padding: 1px 8px; font-size: 11px; }
+ul { list-style: none; margin: 0; padding: 0; }
+.task { display: flex; align-items: center; gap: 8px; padding: 7px 6px; border-bottom: 1px solid rgba(255,255,255,.06); }
+.task .grow { flex: 1; min-width: 0; }
+.task .t-title { font-size: 13px; }
+.task.overdue .t-title { color: #ff9db0; }
+.task .t-meta { font-size: 10.5px; opacity: .6; }
+.badge { font-size: 10px; padding: 1px 6px; border-radius: 6px; background: rgba(255,255,255,.1); }
+.badge.S { color: #cfe8ff; } .badge.M { color: #ffe9a8; } .badge.L { color: #ffb3c1; }
+.iconbtn { background: transparent; border: 0; color: #f4eef2; cursor: pointer; font-size: 14px; opacity: .7; }
+.iconbtn:hover { opacity: 1; }
+.done .t-title { text-decoration: line-through; opacity: .55; }
+.empty { opacity: .6; font-size: 12px; padding: 10px 2px; }
+.done-wrap { margin-top: 10px; }
+.done-wrap summary { cursor: pointer; opacity: .75; font-size: 12px; }
+
+.rules { padding: 0 14px 16px; }
+.rules summary { cursor: pointer; opacity: .8; font-size: 12px; padding: 8px 0; }
+.rules label { display: block; font-size: 11px; opacity: .7; margin: 8px 0 3px; }
+.rules textarea { width: 100%; background: #1e1019; color: #fff; border: 1px solid rgba(255,255,255,.14);
+  border-radius: 8px; padding: 6px; font-size: 11px; resize: vertical; }
+.ghost { margin-top: 8px; background: transparent; border: 1px solid rgba(255,255,255,.2); color: #fff;
+  border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+.hint { font-size: 10.5px; opacity: .55; margin-top: 6px; }

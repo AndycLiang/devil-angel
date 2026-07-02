@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>Devil & Angel</title>
+</head>
+<body>
+  <header>
+    <div class="brand">😇 <span>Devil &amp; Angel</span> 😈</div>
+    <div class="tabs">
+      <button class="tab active" data-view="day">Today</button>
+      <button class="tab" data-view="week">This week</button>
+    </div>
+  </header>
+
+  <section class="soul">
+    <div class="meter">
+      <span class="cap heaven">Heaven</span>
+      <div class="bar"><div class="needle"></div></div>
+      <span class="cap hell">Hell</span>
+    </div>
+    <div class="stats">
+      <div class="stat halo">Halo <b id="halo">0</b></div>
+      <div class="stat sin">Sin <b id="sin">0</b></div>
+      <div class="stat bal">Balance <b id="bal">0</b></div>
+    </div>
+    <div class="verdict" id="verdict">—</div>
+  </section>
+
+  <section class="add">
+    <input id="title" type="text" placeholder="Add a task the angel can nag about…" maxlength="120" />
+    <div class="row">
+      <div class="sizes" id="sizes">
+        <button data-size="S" class="active">S <small>+10</small></button>
+        <button data-size="M">M <small>+25</small></button>
+        <button data-size="L">L <small>+50</small></button>
+      </div>
+      <input id="due" type="datetime-local" title="Optional due time" />
+      <button id="addBtn" class="primary">Add</button>
+    </div>
+  </section>
+
+  <section class="tasks">
+    <h3>Open tasks <span id="openCount" class="pill">0</span></h3>
+    <ul id="taskList"></ul>
+    <div id="empty" class="empty" hidden>No open tasks. The devil likes those odds.</div>
+    <details class="done-wrap">
+      <summary>Completed today (<span id="doneCount">0</span>)</summary>
+      <ul id="doneList"></ul>
+    </details>
+  </section>
+
+  <section class="rules">
+    <details>
+      <summary>Site rules (what feeds the devil vs the angel)</summary>
+      <label>Distraction sites (comma-separated domains)</label>
+      <textarea id="distSites" rows="2"></textarea>
+      <label>Productive sites</label>
+      <textarea id="prodSites" rows="2"></textarea>
+      <button id="saveRules" class="ghost">Save rules</button>
+      <div class="hint">Changes take effect on the next page load or refresh.</div>
+    </details>
+  </section>
+
+  <script src="popup.js"></script>
+</body>
+</html>
